@@ -1,26 +1,81 @@
-# BFSI Loan Prediction System
+## Model Performance
 
-## Project Overview
-This project predicts loan interest rates using Linear Regression.
+- Algorithm: Linear Regression
+- Mean Absolute Error (MAE): 0.80
+- R² Score: 0.897
 
-## Technologies Used
-- Python
-- Pandas
-- Scikit-learn
-- Excel
-- Power BI
-- FastAPI
-- HTML
-- Git and GitHub
+## Dashboard Preview
 
-## Model
-Algorithm: Linear Regression
+![Power BI Dashboard](screenshots/dashboard.png)
 
-Target Variable: Interest_Rate
+## Project Features
 
-## Project Objective
-To analyze customer and loan data and predict suitable interest rates.
+- Data preprocessing
+- Loan interest rate prediction
+- Power BI dashboard
+- FastAPI integration
+- HTML prediction interface## Model Performance
 
-## Developed By
-Prithivika S M
-Department of Data Science
+- Algorithm: Linear Regression
+- Mean Absolute Error (MAE): 0.80
+- R² Score: 0.897
+
+## Dashboard Preview
+
+![Power BI Dashboard](screenshots/dashboard.png)
+
+## Project Features
+
+- Data preprocessing
+- Loan interest rate prediction
+- Power BI dashboard
+- FastAPI integration
+- HTML prediction interface## Model Performance
+
+- Algorithm: Linear Regression
+- Mean Absolute Error (MAE): 0.80
+- R² Score: 0.897
+
+## Dashboard Preview
+
+![Power BI Dashboard](screenshots/dashboard.png)
+
+## Project Features
+
+- Data preprocessing
+- Loan interest rate prediction
+- Power BI dashboard
+- FastAPI integration
+- HTML prediction interface## Model Performance
+
+- Algorithm: Linear Regression
+- Mean Absolute Error (MAE): 0.80
+- R² Score: 0.897
+
+## Dashboard Preview
+
+![Power BI Dashboard](screenshots/dashboard.png)
+
+## Project Features
+
+- Data preprocessing
+- Loan interest rate prediction
+- Power BI dashboard
+- FastAPI integration
+- HTML prediction interface## Model Performance
+
+- Algorithm: Linear Regression
+- Mean Absolute Error (MAE): 0.80
+- R² Score: 0.897
+
+## Dashboard Preview
+
+![Power BI Dashboard](screenshots/dashboard.png)
+
+## Project Features
+
+- Data preprocessing
+- Loan interest rate prediction
+- Power BI dashboard
+- FastAPI integration
+- HTML prediction interface
