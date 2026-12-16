@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Interest Rate Prediction</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f7;
+            padding: 30px;
+        }
+        .container {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+        }
+        h2 {
+            text-align: center;
+            color: #17365d;
+        }
+        input {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0 15px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #17365d;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        #result {
+            margin-top: 20px;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Loan Interest Rate Prediction</h2>
+
+    <form id="loanForm">
+        <label>Age</label>
+        <input type="number" id="Age" value="35" required>
+
+        <label>Income</label>
+        <input type="number" id="Income" value="50222" required>
+
+        <label>Credit Score</label>
+        <input type="number" id="Credit_Score" value="780" required>
+
+        <label>Loan Amount</label>
+        <input type="number" id="Loan_Amount" value="625581" required>
+
+        <label>Loan Term</label>
+        <input type="number" id="Loan_Term" value="36" required>
+
+        <label>Existing Loan (0 or 1)</label>
+        <input type="number" id="Existing_Loan" min="0" max="1" value="0" required>
+
+        <label>Debt to Income</label>
+        <input type="number" id="Debt_to_Income" step="0.01" value="0.38" required>
+
+        <label>Self Employed (0 or 1)</label>
+        <input type="number" id="Employment_Status_Self_Employed"
+               min="0" max="1" value="1" required>
+
+        <button type="submit">Predict Interest Rate</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script>
+document.getElementById("loanForm").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const fields = [
+        "Age", "Income", "Credit_Score", "Loan_Amount",
+        "Loan_Term", "Existing_Loan", "Debt_to_Income",
+        "Employment_Status_Self_Employed"
+    ];
+
+    const data = {};
+    fields.forEach(field => {
+        data[field] = Number(document.getElementById(field).value);
+    });
+
+    const result = document.getElementById("result");
+    result.innerText = "Calculating...";
+
+    try {
+        const response = await fetch("/predict", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify(data)
+        });
+
+        const output = await response.json();
+
+        if (!response.ok) {
+            throw new Error(JSON.stringify(output));
+        }
+
+        result.innerText =
+            "Predicted Interest Rate: " +
+            output.Predicted_Interest_Rate + "%";
+
+    } catch (error) {
+        result.innerText = "Error: " + error.message;
+    }
+});
+</script>
+</body>
+</html>
