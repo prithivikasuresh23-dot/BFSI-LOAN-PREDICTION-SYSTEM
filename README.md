@@ -22,7 +22,7 @@
 
 ## Dashboard Preview
 
-![Power BI Dashboard](screenshots/dashboard.png)
+![Power BI Dashboard](dashboard.png)
 
 ## Project Features
 
